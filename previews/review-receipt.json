@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.0753600001335144,
+      0.2652600109577179,
+      0.2747400104999542
+    ],
+    "bounds_min": [
+      -0.0753600001335144,
+      0.0,
+      -0.40626999735832214
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 1.052991271018982,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.13263000547885895,
+      -0.06576499342918396
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 23,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 1.052991271018982,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 11620,
+    "vertex_count": 5888,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 184512,
+    "path": "\\\\?\\C:\\github\\eco-intent\\trichosurus-vulpecula\\dist\\trichosurus-vulpecula.10d",
+    "sha256": "8c42553baec281a84b6bec8d20253dfa836c29b1bc743ba30e63e0aba298765b"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 155782,
+      "camera_distance_applied": 1.052991271018982,
+      "camera_distance_requested": 1.052991271018982,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.13263000547885895,
+        -0.06576499342918396
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "f46aad2e59764d8d55fd47fb213f96080bfcfe52b007ebf81aeb60ac496515ab",
+      "width": 2048
+    },
+    {
+      "bytes": 179555,
+      "camera_distance_applied": 1.052991271018982,
+      "camera_distance_requested": 1.052991271018982,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.13263000547885895,
+        -0.06576499342918396
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "133258b9fd08a2cadcce8880b8927ff66a3f6dd49ae9e2db93947fffc556eb7a",
+      "width": 2048
+    },
+    {
+      "bytes": 131206,
+      "camera_distance_applied": 1.052991271018982,
+      "camera_distance_requested": 1.052991271018982,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.13263000547885895,
+        -0.06576499342918396
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "faf226b7691aeff22de5d4f0df5f83dcd571ce7b8c038924063c6c629ab5d55d",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-22",
+  "slug": "trichosurus-vulpecula",
+  "inspected_by_generator": false
+}
