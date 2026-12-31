@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/trichosurus-vulpecula"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/trichosurus-vulpecula"
 "@type": "HypermediaAssetManifest"
 name: "trichosurus-vulpecula"
 slug: "trichosurus-vulpecula"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:a794d79509f2017b19e48896aae6f298972c44a2b608b5a7024cad8a36519c02"
   pre_upgrade_sha256: "a794d79509f2017b19e48896aae6f298972c44a2b608b5a7024cad8a36519c02"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0754, 0.0, -0.4063]
+  aabb_max_m: [0.0754, 0.2653, 0.2747]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/trichosurus-vulpecula",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/trichosurus-vulpecula",
   "slug": "trichosurus-vulpecula",
   "title": "Common Brushtail Possum",
   "source_repo": "eco-intent",

@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 184512,
-    "path": "\\\\?\\C:\\github\\eco-intent\\trichosurus-vulpecula\\dist\\trichosurus-vulpecula.10d",
+    "path": "\\/?/<workspace>/eco-intent\\trichosurus-vulpecula/dist\\trichosurus-vulpecula.10d",
     "sha256": "8c42553baec281a84b6bec8d20253dfa836c29b1bc743ba30e63e0aba298765b"
   },
   "textures": {

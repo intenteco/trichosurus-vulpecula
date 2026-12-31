@@ -3,7 +3,7 @@
   "name": "trichosurus-vulpecula",
   "domain": "biosphere",
   "work_packet": "TW-22",
-  "entity_iri": "https://ecopunk.org/entity/taxa/trichosurus-vulpecula",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/trichosurus-vulpecula",
   "entry_source": "source/trichosurus-vulpecula.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",
