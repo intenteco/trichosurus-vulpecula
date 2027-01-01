@@ -19,7 +19,7 @@
       0.13263000547885895,
       -0.06576499342918396
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 23,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11620,
     "vertex_count": 5888,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 184512,
-    "path": "\\/?/<workspace>/eco-intent\\trichosurus-vulpecula/dist\\trichosurus-vulpecula.10d",
-    "sha256": "8c42553baec281a84b6bec8d20253dfa836c29b1bc743ba30e63e0aba298765b"
+    "bytes": 1766464,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\trichosurus-vulpecula\\subd\\export\\trichosurus-vulpecula-pbr.10d",
+    "sha256": "f1a79ec6e6bc2f34e0dea48c92792ba14d027480fde6c29b4cc53b8896463606"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 155782,
+      "bytes": 4803291,
       "camera_distance_applied": 1.052991271018982,
       "camera_distance_requested": 1.052991271018982,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "f46aad2e59764d8d55fd47fb213f96080bfcfe52b007ebf81aeb60ac496515ab",
+      "sha256": "52948265c4dacee227f0269e8dd8b933c8c1c9c95ece3221502b113d650d955e",
       "width": 2048
     },
     {
-      "bytes": 179555,
+      "bytes": 4790421,
       "camera_distance_applied": 1.052991271018982,
       "camera_distance_requested": 1.052991271018982,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "133258b9fd08a2cadcce8880b8927ff66a3f6dd49ae9e2db93947fffc556eb7a",
+      "sha256": "199881248ddf5433df1a004671962cbcad6ad3edc30d9522a92cbc2e28d45c74",
       "width": 2048
     },
     {
-      "bytes": 131206,
+      "bytes": 4759107,
       "camera_distance_applied": 1.052991271018982,
       "camera_distance_requested": 1.052991271018982,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "faf226b7691aeff22de5d4f0df5f83dcd571ce7b8c038924063c6c629ab5d55d",
+      "sha256": "2da8e0810815fbfb16a8e4728c53232baafac268af51687863daa1f5f571dffe",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-22",
-  "slug": "trichosurus-vulpecula",
-  "inspected_by_generator": false
+  ]
 }
