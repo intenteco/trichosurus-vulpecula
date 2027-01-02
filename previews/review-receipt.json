@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 1.052991271018982,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1766464,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\trichosurus-vulpecula\\subd\\export\\trichosurus-vulpecula-pbr.10d",
-    "sha256": "f1a79ec6e6bc2f34e0dea48c92792ba14d027480fde6c29b4cc53b8896463606"
+    "bytes": 1770816,
+    "path": "\\\\?\\C:\\github\\eco-intent\\trichosurus-vulpecula\\dist\\trichosurus-vulpecula-pbr.10d",
+    "sha256": "a11e502b96467098abe2ab5970a773ad887082fb7115c4ffd97cdedd8476aa27"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/trichosurus-vulpecula-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\trichosurus-vulpecula\\dist\\trichosurus-vulpecula.hmc",
+    "hmc_sha256": "c9a63eee98813b5d755c07dbf5260733e7ef625b908d53c13c3eaad211ceae20",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4803291,
+      "bytes": 690806,
       "camera_distance_applied": 1.052991271018982,
       "camera_distance_requested": 1.052991271018982,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "52948265c4dacee227f0269e8dd8b933c8c1c9c95ece3221502b113d650d955e",
-      "width": 2048
+      "height": 768,
+      "sha256": "80350ecbf2bef69d77a137fb6aca4d46340ebb0e86937138cda84a644fc563ac",
+      "width": 768
     },
     {
-      "bytes": 4790421,
+      "bytes": 687189,
       "camera_distance_applied": 1.052991271018982,
       "camera_distance_requested": 1.052991271018982,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "199881248ddf5433df1a004671962cbcad6ad3edc30d9522a92cbc2e28d45c74",
-      "width": 2048
+      "height": 768,
+      "sha256": "b95e70aade579f9b941259278a32438c067c9d92cce03e9917a7d88186436043",
+      "width": 768
     },
     {
-      "bytes": 4759107,
+      "bytes": 678527,
       "camera_distance_applied": 1.052991271018982,
       "camera_distance_requested": 1.052991271018982,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "2da8e0810815fbfb16a8e4728c53232baafac268af51687863daa1f5f571dffe",
-      "width": 2048
+      "height": 768,
+      "sha256": "9a20130bb99238cea762c07b265f71b26b6049ce39392bcd6a190df8451a7191",
+      "width": 768
     }
   ]
 }
